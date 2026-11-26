@@ -214,7 +214,7 @@ Wenxing Zhou, Chao Xu, Lian Peng, **Xuelin Zhang***.
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">[17] Journal of HZAU 2025 [Q2, T2]</div><img src='images/hzau.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Citrus Pollen Viability Detection via Modified YOLOv11-FS Model](http://hnxbl.cnjournals.net/hznydxzren/article/abstract/L202507001)
+[Citrus Pollen Viability Detection via Modified YOLOv11-FS Model](https://d.wanfangdata.com.cn/periodical/hznydx202603007)
 
 Liyuan Liu, **Xuelin Zhang**, Hong Chen, Weifu Li, Jianhua Liao, Kaidong Xie, Xiaomeng Wu, Yaohui Chen*.
 
